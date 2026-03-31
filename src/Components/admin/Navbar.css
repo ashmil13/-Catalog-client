@@ -1,0 +1,134 @@
+
+.main-boxing {
+  background-color: #ffffff;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  overflow-y: auto;
+  z-index: 1000;
+  border-right: 1px solid #e0e0e0;
+}
+
+
+.top-daster {
+  color: #333333;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  text-align: center;
+}
+
+
+.nav-boxing {
+  padding: 10px 0;
+  background-color: #ffffff;
+}
+
+/* Navigation items */
+.prop {
+  margin: 0;
+  padding: 0;
+}
+
+.prop a {
+  display: block;
+  padding: 15px 20px;
+  color: #555555;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+  font-size: 0.95rem;
+}
+
+.prop a:hover {
+  background-color: #f8f9fa;
+  color: #007bff;
+  border-left-color: #007bff;
+  text-decoration: none;
+}
+
+.prop a i {
+  margin-right: 12px;
+  font-size: 1rem;
+  width: 16px;
+  text-align: center;
+  color: #666666;
+}
+
+
+.prop a.active {
+  background-color: #007bff;
+  color: white;
+  border-left-color: #0056b3;
+}
+
+.prop a.active i {
+  color: white;
+}
+
+.main-boxing::-webkit-scrollbar {
+  width: 6px;
+}
+
+.main-boxing::-webkit-scrollbar-track {
+  background: #f8f9fa;
+}
+
+.main-boxing::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+.main-boxing::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+
+@media (max-width: 768px) {
+  .main-boxing {
+    width: 200px;
+  }
+  
+  .top-daster {
+    font-size: 1.2rem;
+    padding: 15px;
+  }
+  
+  .prop a {
+    padding: 12px 15px;
+    font-size: 0.9rem;
+  }
+  
+  .prop a i {
+    margin-right: 10px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-boxing {
+    width: 180px;
+  }
+  
+  .top-daster {
+    font-size: 1.1rem;
+    padding: 12px;
+  }
+  
+  .prop a {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+  
+  .prop a i {
+    margin-right: 8px;
+    font-size: 0.85rem;
+  }
+}
